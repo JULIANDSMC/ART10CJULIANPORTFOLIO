@@ -73,20 +73,23 @@
         <button
           type="button"
           class="artwork-trigger"
-          data-full-src="images/work-03.jpg"
-          data-title="Project Title 03"
-          data-description="Write a short description of your assignment, medium, tools, or concept."
-          aria-label="Enlarge Project Title 03"
+          data-full-src="images/Adobe Express - Julian_Davey_Steina%20Presentation%202-sm.mp4"
+          data-media-type="video"
+          data-title="Steina Presentation"
+          data-description="A presentation by Julian Davey on Steina."
+          aria-label="Play Steina Presentation"
         >
-          <div class="image-frame">
-            <img
-              src="images/work-03.jpg"
-              alt="Describe what appears in Project Title 03"
-            />
+          <div class="image-frame video-frame">
+            <video
+              src="images/Adobe Express - Julian_Davey_Steina%20Presentation%202-sm.mp4"
+              muted
+              preload="metadata"
+              aria-label="Steina presentation video"
+            ></video>
           </div>
           <div class="card-body">
-            <h3>Project Title 03</h3>
-            <p>Write a short description of your assignment, medium, tools, or concept.</p>
+            <h3>Project 3: Steina Presentation</h3>
+            <p>A presentation by Julian Davey on Steina.</p>
           </div>
         </button>
       </article>
@@ -117,7 +120,13 @@
       >
         &times;
       </button>
-      <img id="lightbox-image" src="" alt="" />
+      <img id="lightbox-image" src="" alt="" hidden />
+      <video
+        id="lightbox-video"
+        controls
+        preload="metadata"
+        hidden
+      ></video>
       <div class="lightbox-caption">
         <h3 id="lightbox-title"></h3>
         <p id="lightbox-description"></p>
