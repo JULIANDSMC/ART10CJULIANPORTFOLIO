@@ -1,22 +1,130 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <!-- THE BACKSTAGE -->
-    <!-- This is where you put things the audience doesn't see directly, 
-         but are necessary for the show: titles, links to CSS (costumes/sets), and metadata. -->
-    <title>Julian's Portfolio</title> <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-  </head>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Julian Davey — Portfolio</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">Digital Media Portfolio</p>
+      <h1 class="artist-name">Julian Davey</h1>
+      <p class="bio">
+        Add your introduction here: your degree or focus area, mediums you work in,
+        and what visitors will find in this gallery.
+      </p>
+    </div>
+  </header>
 
-  <body>
-    <!-- THE STAGE -->
-    <!-- Everything inside the <body> tags is what the visitor actually sees on the screen: 
-         your text, images, videos, and buttons. -->
-    
-    <h1>Welcome to My Portfolio</h1>
-    <img src="images/art1.jpg" class="gallery-image" alt="My Art">
+  <main class="container gallery-section">
+    <div class="section-heading">
+      <h2>Assignments &amp; Projects</h2>
+      <p class="hint">Select any work to open a larger view.</p>
+    </div>
 
-    <!-- THE END OF THE STAGE -->
-      <script src="script.js"></script> </body> 
+    <section class="gallery-grid" aria-label="Digital media projects">
+      <article class="artwork-card">
+        <button
+          type="button"
+          class="artwork-trigger"
+          data-full-src="images/work-01.jpg"
+          data-title="Project Title 01"
+          data-description="Write a short description of your assignment, medium, tools, or concept."
+          aria-label="Enlarge Project Title 01"
+        >
+          <div class="image-frame">
+            <img
+              src="images/work-01.jpg"
+              alt="Describe what appears in Project Title 01"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Project Title 01</h3>
+            <p>Write a short description of your assignment, medium, tools, or concept.</p>
+          </div>
+        </button>
+      </article>
+
+      <article class="artwork-card">
+        <button
+          type="button"
+          class="artwork-trigger"
+          data-full-src="images/work-02.jpg"
+          data-title="Project Title 02"
+          data-description="Write a short description of your assignment, medium, tools, or concept."
+          aria-label="Enlarge Project Title 02"
+        >
+          <div class="image-frame">
+            <img
+              src="images/work-02.jpg"
+              alt="Describe what appears in Project Title 02"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Project Title 02</h3>
+            <p>Write a short description of your assignment, medium, tools, or concept.</p>
+          </div>
+        </button>
+      </article>
+
+      <article class="artwork-card">
+        <button
+          type="button"
+          class="artwork-trigger"
+          data-full-src="images/work-03.jpg"
+          data-title="Project Title 03"
+          data-description="Write a short description of your assignment, medium, tools, or concept."
+          aria-label="Enlarge Project Title 03"
+        >
+          <div class="image-frame">
+            <img
+              src="images/work-03.jpg"
+              alt="Describe what appears in Project Title 03"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Project Title 03</h3>
+            <p>Write a short description of your assignment, medium, tools, or concept.</p>
+          </div>
+        </button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Julian Davey</p>
+    </div>
+  </footer>
+
+  <div
+    id="lightbox"
+    class="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-close="true"></div>
+    <div class="lightbox-panel">
+      <button
+        type="button"
+        id="lightbox-close"
+        class="lightbox-close"
+        aria-label="Close enlarged view"
+      >
+        &times;
+      </button>
+      <img id="lightbox-image" src="" alt="" />
+      <div class="lightbox-caption">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-description"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
 </html>
-   <img src="10C_Project1/my-artwork.jpg" alt="Description of my art" class="gallery-image">
